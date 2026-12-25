@@ -78,3 +78,7 @@ Add `SKILL.md` to an AI assistant with access to the Google Sheet so it can be i
 ## License
 
 This project is licensed under the [GNU Affero General Public License v3.0](https://github.com/salirezak/rial-skill/blob/master/LICENSE).
+
+---
+
+*Built with AI assistance.*
