@@ -74,3 +74,7 @@ Messages from other senders are still recorded with the raw sender name and `-` 
 ### 3. AI Skill
 
 Add `SKILL.md` to an AI assistant with access to the Google Sheet so it can be invoked through chat to read and analyze the `Records` sheet.
+
+## License
+
+This project is licensed under the [GNU Affero General Public License v3.0](https://github.com/salirezak/rial-skill/blob/master/LICENSE).
